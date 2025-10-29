@@ -1,0 +1,8 @@
+﻿  test6.4it.cpp
+D:\Коди\АП\6.4\6.4.cpp(72,12): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/test6.4it.cpp')
+  
+D:\Коди\АП\6.4\6.4.cpp(76,13): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/test6.4it.cpp')
+  
+  test6.4it.vcxproj -> D:\Коди\АП\6.4\x64\Debug\test6.4it.dll
